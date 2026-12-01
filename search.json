@@ -1,0 +1,128 @@
+[
+  {
+    "objectID": "publicacoes.html",
+    "href": "publicacoes.html",
+    "title": "Publicações",
+    "section": "",
+    "text": "Em preparação\nArtigo derivado da dissertação de mestrado, sobre aprendizado de máquina causal para estimar a resposta do aceite à taxa de juros em crédito. Mais detalhes em Pesquisa."
+  },
+  {
+    "objectID": "publicacoes.html#artigos",
+    "href": "publicacoes.html#artigos",
+    "title": "Publicações",
+    "section": "",
+    "text": "Em preparação\nArtigo derivado da dissertação de mestrado, sobre aprendizado de máquina causal para estimar a resposta do aceite à taxa de juros em crédito. Mais detalhes em Pesquisa."
+  },
+  {
+    "objectID": "publicacoes.html#trabalhos-acadêmicos",
+    "href": "publicacoes.html#trabalhos-acadêmicos",
+    "title": "Publicações",
+    "section": "Trabalhos acadêmicos",
+    "text": "Trabalhos acadêmicos\n\nPortfólio de trabalhos da disciplina AEDI (PPCA/UnB). Análises estatísticas desenvolvidas no mestrado. Acessar"
+  },
+  {
+    "objectID": "publicacoes.html#divulgação",
+    "href": "publicacoes.html#divulgação",
+    "title": "Publicações",
+    "section": "Divulgação",
+    "text": "Divulgação\n\nTextos no Medium. Artigos sobre ciência de dados e aprendizado de máquina. angelobuso-jr.medium.com"
+  },
+  {
+    "objectID": "pesquisa.html",
+    "href": "pesquisa.html",
+    "title": "Pesquisa",
+    "section": "",
+    "text": "Quando um cliente negocia a taxa de juros de um empréstimo, qual a probabilidade de ele aceitar uma contraproposta, e como essa probabilidade muda conforme a taxa oferecida? Se soubermos responder isso de forma confiável, dá para escolher a taxa que equilibra a chance de fechar o negócio com a rentabilidade da operação, em vez de depender apenas de regras fixas.\nO problema parece de previsão, mas é de causalidade: o que interessa é o efeito de mudar a taxa, e não só a correlação entre taxa e aceite observada no histórico. Ofertas não são distribuídas ao acaso, então um modelo preditivo comum tende a confundir o efeito da taxa com o perfil de quem a recebeu."
+  },
+  {
+    "objectID": "pesquisa.html#a-pergunta",
+    "href": "pesquisa.html#a-pergunta",
+    "title": "Pesquisa",
+    "section": "",
+    "text": "Quando um cliente negocia a taxa de juros de um empréstimo, qual a probabilidade de ele aceitar uma contraproposta, e como essa probabilidade muda conforme a taxa oferecida? Se soubermos responder isso de forma confiável, dá para escolher a taxa que equilibra a chance de fechar o negócio com a rentabilidade da operação, em vez de depender apenas de regras fixas.\nO problema parece de previsão, mas é de causalidade: o que interessa é o efeito de mudar a taxa, e não só a correlação entre taxa e aceite observada no histórico. Ofertas não são distribuídas ao acaso, então um modelo preditivo comum tende a confundir o efeito da taxa com o perfil de quem a recebeu."
+  },
+  {
+    "objectID": "pesquisa.html#a-abordagem",
+    "href": "pesquisa.html#a-abordagem",
+    "title": "Pesquisa",
+    "section": "A abordagem",
+    "text": "A abordagem\n\nEfeitos de tratamento contínuos: a taxa é tratada como uma “dose”, e o objetivo é estimar a curva dose-resposta da probabilidade de aceite.\nAprendizado de máquina causal: estimadores que combinam modelos flexíveis com ajustes para o viés de seleção dos dados observacionais.\nDa estimativa à decisão: usar a curva estimada para buscar a taxa que maximiza o resultado esperado e compará-la com regras de precificação determinísticas.\nMétodos tabulares modernos: avaliação de modelos recentes para dados tabulares dentro do pipeline causal.\n\nAplicação: crédito consignado."
+  },
+  {
+    "objectID": "pesquisa.html#ficha",
+    "href": "pesquisa.html#ficha",
+    "title": "Pesquisa",
+    "section": "Ficha",
+    "text": "Ficha\n\n  Programa Mestrado Profissional em Computação Aplicada (PPCA), Universidade de Brasília\n  Orientação Prof. Dr. Guilherme Souza Rodrigues\n  Situação Em andamento, com conclusão prevista para 2027\n  Palavras-chave inferência causal · tratamentos contínuos · curvas dose-resposta · precificação · crédito"
+  },
+  {
+    "objectID": "pesquisa.html#interesses",
+    "href": "pesquisa.html#interesses",
+    "title": "Pesquisa",
+    "section": "Interesses",
+    "text": "Interesses\nInferência causal com dados observacionais · Precificação e decisão sob incerteza · Aprendizado de máquina para dados tabulares · Reprodutibilidade e uso de agentes de IA na pesquisa.\n\nResultados, artigos e materiais serão publicados em Publicações à medida que forem saindo."
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Currículo",
+    "section": "",
+    "text": "Em andamento Mestrado Profissional em Computação Aplicada (PPCA), Universidade de Brasília\n  MBA Auditoria e Controladoria, FGV\n  MBA Gestão Bancária\n  Graduação Ciências Econômicas"
+  },
+  {
+    "objectID": "cv.html#formação",
+    "href": "cv.html#formação",
+    "title": "Currículo",
+    "section": "",
+    "text": "Em andamento Mestrado Profissional em Computação Aplicada (PPCA), Universidade de Brasília\n  MBA Auditoria e Controladoria, FGV\n  MBA Gestão Bancária\n  Graduação Ciências Econômicas"
+  },
+  {
+    "objectID": "cv.html#atuação",
+    "href": "cv.html#atuação",
+    "title": "Currículo",
+    "section": "Atuação",
+    "text": "Atuação\nEconomista com atuação em finanças e análise de dados, com foco em modelagem quantitativa e apoio à decisão."
+  },
+  {
+    "objectID": "cv.html#competências",
+    "href": "cv.html#competências",
+    "title": "Currículo",
+    "section": "Competências",
+    "text": "Competências\n\nLinguagens: Python (pandas, NumPy, scikit-learn, Matplotlib, Seaborn), R, SAS, SQL\nModelagem: inferência causal, modelagem preditiva, classificação, regressão, clustering, séries temporais\nDomínio: finanças quantitativas, precificação de crédito\nFerramentas e práticas: Git/GitHub, Quarto, LaTeX, Streamlit, métodos ágeis (Scrum/Kanban), agentes de IA no fluxo de pesquisa"
+  },
+  {
+    "objectID": "cv.html#perfis",
+    "href": "cv.html#perfis",
+    "title": "Currículo",
+    "section": "Perfis",
+    "text": "Perfis\n\n  GitHub github.com/angeloBuso\n  LinkedIn linkedin.com/in/angelo-buso\n  Medium angelobuso-jr.medium.com"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Angelo Buso",
+    "section": "",
+    "text": "AB\n  \n    Economista · Cientista de dados · Mestrando PPCA/UnB\n    Angelo Buso\n    Pesquiso aprendizado de máquina causal aplicado à precificação de crédito.\n    \n      GitHub\n      LinkedIn\n      Medium\n      \n      \n    \n  \n\nSou economista e cientista de dados, e faço mestrado em Computação Aplicada no PPCA da Universidade de Brasília. Minha pesquisa investiga como a probabilidade de um cliente aceitar uma oferta de crédito responde à taxa de juros, e como usar métodos de inferência causal e aprendizado de máquina para escolher taxas que equilibrem essa chance de aceite com a rentabilidade da operação.\nAntes da pesquisa, vim de uma trajetória em finanças e análise de dados, com formação complementar em auditoria, controladoria e gestão bancária. Hoje meu interesse está na interseção entre economia, estatística e computação: modelos que não só preveem bem, mas que respondem a perguntas do tipo “o que aconteceria se…”.\nTambém escrevo sobre como faço pesquisa com agentes de IA: organização de projeto, escrita, código e publicação, inclusive deste site. É a seção Fazendo & Aprendendo.\n\n  \n    Pesquisa\n    ML causal para precificação de crédito\n    Curvas de resposta à taxa, efeitos de tratamento contínuos e decisão de preço.\n  \n  \n    Projetos\n    Do algoritmo ao dashboard\n    SVM e regressão implementados do zero, visão computacional, classificação e apps em Streamlit.\n  \n  \n    Fazendo & Aprendendo\n    Pesquisa com agentes de IA\n    Diário de bordo: como uso agentes para organizar, escrever e publicar.\n  \n\n\nFora do teclado: família, corrida de rua e videogame."
+  },
+  {
+    "objectID": "notas/index.html",
+    "href": "notas/index.html",
+    "title": "Fazendo & Aprendendo",
+    "section": "",
+    "text": "Nenhum item correspondente"
+  },
+  {
+    "objectID": "projetos.html",
+    "href": "projetos.html",
+    "title": "Projetos",
+    "section": "",
+    "text": "Implementação manual de uma Máquina de Vetores de Suporte (SVM) e de um regressor linear por multiplicação matricial, sem bibliotecas de ML, para entender a matemática e a estatística por trás dos modelos.\n    PythonNumPyÁlgebra linearOtimização\n    \n      SVM →\n      Regressor →\n      Repositório →\n    \n  \n\n  \n    \n    Análise de ocorrências aeronáuticas com um dashboard interativo para explorar os dados por conta própria.\n    StreamlitVisualizaçãoAnálise exploratória\n    \n      Análise →\n      Dashboard →\n    \n  \n\n  \n    \n    Redução de dimensionalidade com Análise de Componentes Principais combinada a classificadores de aprendizado de máquina para reconhecer rostos.\n    PCAVisão computacionalscikit-learn\n    Projeto →\n  \n\n  \n    \n    Classificador binário para transações fraudulentas, um problema clássico de classes desbalanceadas, em que acertar a minoria importa mais que a acurácia geral.\n    ClassificaçãoClasses desbalanceadasFinanças\n    Projeto →\n  \n\n  \n    \n    Trabalhos de análise estatística de dados desenvolvidos no mestrado, publicados como site.\n    EstatísticaMestrado\n    Acessar →\n  \n\n  \n    \n    Coleção de algoritmos de aprendizado de máquina aplicados a problemas práticos, com a matemática de cada um.\n    RegressãoClassificaçãoClustering\n    Projeto →"
+  },
+  {
+    "objectID": "projetos.html#arquivo",
+    "href": "projetos.html#arquivo",
+    "title": "Projetos",
+    "section": "Arquivo",
+    "text": "Arquivo\n\n\nAnálise de dados do Airbnb no Rio de Janeiro\nE o Rio de Janeiro continua lindo? Análise da violência no estado\nPanorama da Covid-19 no Brasil e no mundo\nClassificador de churn\nNuvem de palavras com técnicas de PLN\nAplicativo que gera nuvens de palavras\nManipulação de imagens com Python\nRaspagem de perfis profissionais"
+  }
+]

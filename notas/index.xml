@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>Angelo Buso</title>
+<link>https://angelobuso.github.io/notas/</link>
+<atom:link href="https://angelobuso.github.io/notas/index.xml" rel="self" type="application/rss+xml"/>
+<description>Economista e cientista de dados. Pesquisa em aprendizado de máquina causal aplicado à precificação de crédito (PPCA/UnB).</description>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Tue, 01 Dec 2026 01:08:44 GMT</lastBuildDate>
+</channel>
+</rss>
