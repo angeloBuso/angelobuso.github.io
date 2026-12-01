@@ -8,7 +8,7 @@ page-layout: article
 <style>#title-block-header{display:none;}</style>
 <div class="hero">
   <!-- Para usar sua foto: salve em img/foto.jpg e troque "AB" por <img src="img/foto.jpg" alt="Angelo Buso"> -->
-  <div class="hero-photo">AB</div>
+  <div class="hero-photo"><img src="img/foto.png" alt="Angelo Buso"></div>
   <div class="hero-text">
     <div class="kicker">Economista · Cientista de dados · Mestrando PPCA/UnB</div>
     <h1>Angelo Buso</h1>
