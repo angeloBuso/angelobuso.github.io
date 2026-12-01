@@ -1,0 +1,60 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+    - "notas/**/*.qmd"
+
+lang: pt
+
+website:
+  title: "Angelo Buso"
+  description: "Economista e cientista de dados. Pesquisa em aprendizado de máquina causal aplicado à precificação de crédito (PPCA/UnB)."
+  site-url: "https://angelobuso.github.io"
+  repo-url: "https://github.com/angeloBuso/angelobuso.github.io"
+  # Rascunhos (draft: true) não são publicados. Para ver rascunhos localmente:
+  #   quarto preview --profile preview
+  draft-mode: gone
+  open-graph: true
+  twitter-card: true
+  search: true
+  page-navigation: false
+  navbar:
+    left:
+      - text: "Início"
+        href: index.qmd
+      - text: "Pesquisa"
+        href: pesquisa.qmd
+      - text: "Publicações"
+        href: publicacoes.qmd
+      - text: "Projetos"
+        href: projetos.qmd
+      - text: "Fazendo & Aprendendo"
+        href: notas/index.qmd
+      - text: "CV"
+        href: cv.qmd
+    right:
+      - icon: github
+        href: https://github.com/angeloBuso
+        aria-label: GitHub
+      - icon: linkedin
+        href: https://www.linkedin.com/in/angelo-buso
+        aria-label: LinkedIn
+      - icon: medium
+        href: https://angelobuso-jr.medium.com/
+        aria-label: Medium
+  page-footer:
+    left: "© Angelo Buso"
+    right: "Feito com [Quarto](https://quarto.org) e alguns agentes."
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">

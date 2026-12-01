@@ -1,0 +1,40 @@
+---
+title: "Currículo"
+---
+
+<!-- Quando tiver o PDF: salve em files/cv.pdf e descomente a linha abaixo -->
+<!-- [Baixar CV em PDF](files/cv.pdf){.btn .btn-outline-primary .btn-sm} -->
+
+## Formação
+
+```{=html}
+<ul class="meta-list">
+  <li><strong>Em andamento</strong> Mestrado Profissional em Computação Aplicada (PPCA), Universidade de Brasília</li>
+  <li><strong>MBA</strong> Auditoria e Controladoria, FGV</li>
+  <li><strong>MBA</strong> Gestão Bancária</li>
+  <li><strong>Graduação</strong> Ciências Econômicas</li>
+</ul>
+```
+
+## Atuação
+
+Economista com atuação em finanças e análise de dados, com foco em modelagem quantitativa e apoio à decisão.
+
+## Competências
+
+- **Linguagens:** Python (pandas, NumPy, scikit-learn, Matplotlib, Seaborn), R, SAS, SQL
+- **Modelagem:** inferência causal, modelagem preditiva, classificação, regressão, clustering, séries temporais
+- **Domínio:** finanças quantitativas, precificação de crédito
+- **Ferramentas e práticas:** Git/GitHub, Quarto, LaTeX, Streamlit, métodos ágeis (Scrum/Kanban), agentes de IA no fluxo de pesquisa
+
+## Perfis
+
+```{=html}
+<ul class="meta-list">
+  <li><strong>GitHub</strong> <a href="https://github.com/angeloBuso">github.com/angeloBuso</a></li>
+  <li><strong>LinkedIn</strong> <a href="https://www.linkedin.com/in/angelo-buso">linkedin.com/in/angelo-buso</a></li>
+  <li><strong>Medium</strong> <a href="https://angelobuso-jr.medium.com/">angelobuso-jr.medium.com</a></li>
+  <!-- <li><strong>Lattes</strong> <a href="http://lattes.cnpq.br/SEU_ID">lattes.cnpq.br/SEU_ID</a></li> -->
+  <!-- <li><strong>ORCID</strong> <a href="https://orcid.org/SEU_ORCID">SEU_ORCID</a></li> -->
+</ul>
+```

@@ -1,0 +1,111 @@
+/*-- scss:defaults --*/
+$font-family-sans-serif: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+$headings-font-family: "Source Serif 4", Georgia, serif;
+$headings-font-weight: 600;
+$body-color: #1d2327;
+$primary: #1f4e5f;
+$link-color: #1f4e5f;
+$navbar-bg: #ffffff;
+$navbar-fg: #1d2327;
+$navbar-hl: #1f4e5f;
+$footer-bg: #ffffff;
+$font-size-root: 17px;
+$line-height-base: 1.65;
+
+/*-- scss:rules --*/
+$accent: #b5603a;
+$muted: #5b6770;
+$line: #e3e7ea;
+
+.navbar {
+  border-bottom: 1px solid $line;
+  .navbar-title { font-family: $headings-font-family; font-weight: 600; letter-spacing: .01em; }
+}
+
+h1, h2, h3 { letter-spacing: -0.01em; }
+h2 { margin-top: 2.2rem; }
+.title { font-size: 2.2rem; }
+
+a { text-underline-offset: 3px; }
+
+/* ---------- Início ---------- */
+.hero {
+  display: flex; gap: 2rem; align-items: center;
+  margin: 2.5rem 0 2rem;
+  @media (max-width: 640px) { flex-direction: column; align-items: flex-start; }
+}
+.hero-photo {
+  flex: 0 0 132px; width: 132px; height: 132px; border-radius: 50%;
+  background: linear-gradient(135deg, $primary, lighten($primary, 18%));
+  color: #fff; display: flex; align-items: center; justify-content: center;
+  font-family: $headings-font-family; font-size: 2.6rem; font-weight: 600;
+  overflow: hidden;
+  img { width: 100%; height: 100%; object-fit: cover; }
+}
+.hero-text {
+  h1 { font-size: 2.4rem; margin: 0 0 .3rem; border: 0; }
+  .tagline { font-size: 1.15rem; color: $muted; margin: 0; }
+}
+.kicker {
+  font-size: .78rem; text-transform: uppercase; letter-spacing: .12em;
+  color: $accent; font-weight: 600; margin-bottom: .4rem;
+}
+.link-row {
+  display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; margin-top: 1rem; font-size: .95rem;
+  a { text-decoration: none; font-weight: 500; }
+  a:hover { text-decoration: underline; }
+}
+
+.highlights {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 2rem 0;
+  @media (max-width: 760px) { grid-template-columns: 1fr; }
+}
+.highlight {
+  border: 1px solid $line; border-radius: 10px; padding: 1.1rem 1.2rem;
+  background: #fbfcfc; transition: border-color .15s, transform .15s;
+  h3 { font-size: 1.05rem; margin: .1rem 0 .4rem; }
+  p { font-size: .92rem; color: $muted; margin: 0; }
+  height: 100%;
+  &:hover { border-color: $primary; transform: translateY(-2px); }
+}
+.highlights a.stretched, .highlights a.stretched * { text-decoration: none !important; color: inherit; }
+.highlights a.stretched h3 { color: $primary; }
+
+/* ---------- Cartões de projeto ---------- */
+.project-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.1rem; margin: 1.5rem 0 2rem;
+  @media (max-width: 760px) { grid-template-columns: 1fr; }
+}
+.project {
+  border: 1px solid $line; border-radius: 10px; padding: 1.2rem 1.3rem;
+  display: flex; flex-direction: column;
+  h3 { font-size: 1.1rem; margin: 0 0 .45rem; }
+  p { font-size: .93rem; margin: 0 0 .8rem; }
+  .tags { margin-top: auto; display: flex; flex-wrap: wrap; gap: .35rem; }
+  .links { font-size: .88rem; margin-top: .7rem; display: flex; gap: 1rem; flex-wrap: wrap; }
+}
+.tag {
+  font-size: .74rem; padding: .12rem .55rem; border-radius: 999px;
+  background: rgba($primary, .08); color: $primary; font-weight: 500;
+}
+
+/* ---------- Blocos ---------- */
+.callout-quiet {
+  border-left: 3px solid $accent; padding: .3rem 0 .3rem 1rem; color: $muted; margin: 1.5rem 0;
+}
+.meta-list {
+  list-style: none; padding: 0;
+  li { padding: .45rem 0; border-bottom: 1px solid $line; display: grid; grid-template-columns: 9.5rem 1fr; gap: 1rem;
+       @media (max-width: 540px) { grid-template-columns: 1fr; gap: 0; } }
+  li strong { color: $muted; font-weight: 500; }
+}
+.archive li { margin-bottom: .2rem; }
+
+.pub {
+  border-left: 3px solid $line; padding-left: 1rem; margin: 1rem 0 1.4rem;
+  .status { font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; color: $accent; font-weight: 600; }
+}
+
+/* Listagem de notas */
+.quarto-listing-default .listing-title { font-family: $headings-font-family; }
+.highlights .kicker { color: $accent !important; }

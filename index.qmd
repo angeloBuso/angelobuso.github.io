@@ -1,0 +1,55 @@
+---
+title: "Angelo Buso"
+title-block-banner: false
+page-layout: article
+---
+
+```{=html}
+<style>#title-block-header{display:none;}</style>
+<div class="hero">
+  <!-- Para usar sua foto: salve em img/foto.jpg e troque "AB" por <img src="img/foto.jpg" alt="Angelo Buso"> -->
+  <div class="hero-photo">AB</div>
+  <div class="hero-text">
+    <div class="kicker">Economista · Cientista de dados · Mestrando PPCA/UnB</div>
+    <h1>Angelo Buso</h1>
+    <p class="tagline">Pesquiso aprendizado de máquina causal aplicado à precificação de crédito.</p>
+    <div class="link-row">
+      <a href="https://github.com/angeloBuso">GitHub</a>
+      <a href="https://www.linkedin.com/in/angelo-buso">LinkedIn</a>
+      <a href="https://angelobuso-jr.medium.com/">Medium</a>
+      <!-- <a href="http://lattes.cnpq.br/SEU_ID">Lattes</a> -->
+      <!-- <a href="https://orcid.org/SEU_ORCID">ORCID</a> -->
+    </div>
+  </div>
+</div>
+```
+
+Sou economista e cientista de dados, e faço mestrado em Computação Aplicada no [PPCA da Universidade de Brasília](https://ppca.unb.br/). Minha pesquisa investiga como a probabilidade de um cliente aceitar uma oferta de crédito responde à taxa de juros, e como usar métodos de **inferência causal** e **aprendizado de máquina** para escolher taxas que equilibrem essa chance de aceite com a rentabilidade da operação.
+
+Antes da pesquisa, vim de uma trajetória em finanças e análise de dados, com formação complementar em auditoria, controladoria e gestão bancária. Hoje meu interesse está na interseção entre economia, estatística e computação: modelos que não só preveem bem, mas que respondem a perguntas do tipo *"o que aconteceria se…"*.
+
+Também escrevo sobre **como faço pesquisa com agentes de IA**: organização de projeto, escrita, código e publicação, inclusive deste site. É a seção [Fazendo & Aprendendo](notas/index.qmd).
+
+```{=html}
+<div class="highlights">
+  <a class="stretched" href="pesquisa.html"><div class="highlight">
+    <div class="kicker">Pesquisa</div>
+    <h3>ML causal para precificação de crédito</h3>
+    <p>Curvas de resposta à taxa, efeitos de tratamento contínuos e decisão de preço.</p>
+  </div></a>
+  <a class="stretched" href="projetos.html"><div class="highlight">
+    <div class="kicker">Projetos</div>
+    <h3>Do algoritmo ao dashboard</h3>
+    <p>SVM e regressão implementados do zero, visão computacional, classificação e apps em Streamlit.</p>
+  </div></a>
+  <a class="stretched" href="notas/index.html"><div class="highlight">
+    <div class="kicker">Fazendo & Aprendendo</div>
+    <h3>Pesquisa com agentes de IA</h3>
+    <p>Diário de bordo: como uso agentes para organizar, escrever e publicar.</p>
+  </div></a>
+</div>
+```
+
+::: {.callout-quiet}
+Fora do teclado: família, corrida de rua e videogame.
+:::

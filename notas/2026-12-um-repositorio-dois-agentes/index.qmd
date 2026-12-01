@@ -1,0 +1,44 @@
+---
+title: "Um repositório, dois agentes: como organizei a pesquisa do mestrado"
+description: "Saí de arquivos espalhados no OneDrive para um repositório Git como fonte única, com Claude Code e Codex trabalhando sobre os mesmos documentos."
+date: 2026-12-01
+author: "Angelo Buso"
+categories: [agentes, organização, mestrado]
+draft: true   # RASCUNHO: revise e troque para false (ou apague a linha) para publicar
+---
+
+## O problema
+
+Uso duas LLMs na pesquisa do mestrado. Mantinha um projeto no Claude e outro no ChatGPT, com as mesmas instruções e os mesmos documentos. As versões ficavam centralizadas no OneDrive e eu subia cada arquivo manualmente nos dois projetos. Funcionava até a primeira vez em que um projeto ficou com uma versão e o outro com outra.
+
+## A virada: um repositório como fonte única
+
+Passei a usar um **repositório no GitHub como fonte única** da documentação e dos arquivos `.tex` da dissertação. Os agentes (Claude Code e Codex) trabalham direto sobre esse repositório, e o Overleaf fica sincronizado com ele. Assim, o texto que compilo é o mesmo que os agentes leem.
+
+## Como o repositório está organizado
+
+- **LaTeX na raiz**, ligado ao template do programa.
+- **`pesquisa/`** com pastas por função, cada uma com um prefixo:
+  - `REF`: literatura e fichamentos
+  - `MET`: metodologia, contexto e registro de decisões
+  - `EXP`: experimentos
+  - `DIS`: texto da dissertação
+  - `AVA`: avaliações e críticas recebidas
+- **`AGENTS.md` e `CLAUDE.md` na raiz**, como porta de entrada para cada agente.
+
+Duas regras evitam briga entre fontes:
+
+1. Quando há divergência sobre o **estado da pesquisa**, vale o *registro de decisões*.
+2. Quando a questão é **conduta científica**, vale o arquivo único de instruções do projeto.
+
+## O que aprendi até aqui
+
+<!-- Escreva aqui, com suas palavras: o que melhorou, o que ainda dá atrito,
+     o que você mudaria. Esta é a parte que torna o post seu. -->
+
+- …
+- …
+
+## Próximos passos
+
+<!-- Ex.: como uso os agentes para revisar o texto da qualificação, como versiono decisões, etc. -->

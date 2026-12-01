@@ -1,0 +1,15 @@
+---
+title: "Fazendo & Aprendendo"
+subtitle: "Diário de bordo sobre como uso agentes de IA para pesquisar, escrever e publicar, inclusive este site. Aprendo fazendo e anoto o que funcionou (e o que não funcionou)."
+listing:
+  contents: "*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: false
+  filter-ui: false
+  feed: true
+  date-format: "DD/MM/YYYY"
+page-layout: full
+title-block-banner: false
+---

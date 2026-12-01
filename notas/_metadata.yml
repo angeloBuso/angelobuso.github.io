@@ -1,0 +1,5 @@
+# Opções aplicadas a todos os posts em notas/
+toc: true
+toc-title: "Nesta nota"
+title-block-banner: false
+citation: false

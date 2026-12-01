@@ -1,0 +1,4 @@
+# Perfil usado só para revisar rascunhos localmente:
+#   quarto preview --profile preview
+website:
+  draft-mode: visible

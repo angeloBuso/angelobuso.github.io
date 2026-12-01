@@ -1,0 +1,38 @@
+---
+title: "Pesquisa"
+subtitle: "Aprendizado de máquina causal aplicado à precificação de crédito"
+---
+
+## A pergunta
+
+Quando um cliente negocia a taxa de juros de um empréstimo, **qual a probabilidade de ele aceitar uma contraproposta, e como essa probabilidade muda conforme a taxa oferecida?** Se soubermos responder isso de forma confiável, dá para escolher a taxa que equilibra a chance de fechar o negócio com a rentabilidade da operação, em vez de depender apenas de regras fixas.
+
+O problema parece de previsão, mas é de **causalidade**: o que interessa é o efeito de *mudar* a taxa, e não só a correlação entre taxa e aceite observada no histórico. Ofertas não são distribuídas ao acaso, então um modelo preditivo comum tende a confundir o efeito da taxa com o perfil de quem a recebeu.
+
+## A abordagem
+
+- **Efeitos de tratamento contínuos:** a taxa é tratada como uma "dose", e o objetivo é estimar a curva dose-resposta da probabilidade de aceite.
+- **Aprendizado de máquina causal:** estimadores que combinam modelos flexíveis com ajustes para o viés de seleção dos dados observacionais.
+- **Da estimativa à decisão:** usar a curva estimada para buscar a taxa que maximiza o resultado esperado e compará-la com regras de precificação determinísticas.
+- **Métodos tabulares modernos:** avaliação de modelos recentes para dados tabulares dentro do pipeline causal.
+
+Aplicação: **crédito consignado**.
+
+## Ficha
+
+```{=html}
+<ul class="meta-list">
+  <li><strong>Programa</strong> Mestrado Profissional em Computação Aplicada (PPCA), Universidade de Brasília</li>
+  <li><strong>Orientação</strong> Prof. Dr. Guilherme Souza Rodrigues</li>
+  <li><strong>Situação</strong> Em andamento, com conclusão prevista para 2027</li>
+  <li><strong>Palavras-chave</strong> inferência causal · tratamentos contínuos · curvas dose-resposta · precificação · crédito</li>
+</ul>
+```
+
+## Interesses
+
+Inferência causal com dados observacionais · Precificação e decisão sob incerteza · Aprendizado de máquina para dados tabulares · Reprodutibilidade e uso de agentes de IA na pesquisa.
+
+::: {.callout-quiet}
+Resultados, artigos e materiais serão publicados em [Publicações](publicacoes.qmd) à medida que forem saindo.
+:::

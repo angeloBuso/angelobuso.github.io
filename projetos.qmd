@@ -1,0 +1,72 @@
+---
+title: "Projetos"
+subtitle: "Uma seleção do que construí aprendendo ciência de dados. O restante está no arquivo, no fim da página."
+---
+
+```{=html}
+<div class="project-grid">
+
+  <div class="project">
+    <h3>Algoritmos de ML do zero</h3>
+    <p>Implementação manual de uma Máquina de Vetores de Suporte (SVM) e de um regressor linear por multiplicação matricial, sem bibliotecas de ML, para entender a matemática e a estatística por trás dos modelos.</p>
+    <div class="tags"><span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">Álgebra linear</span><span class="tag">Otimização</span></div>
+    <div class="links">
+      <a href="http://bit.ly/ml_SVM">SVM →</a>
+      <a href="http://bit.ly/ml_regressor">Regressor →</a>
+      <a href="https://github.com/angeloBuso/algoritmos_ML">Repositório →</a>
+    </div>
+  </div>
+
+  <div class="project">
+    <h3>É seguro voar?</h3>
+    <p>Análise de ocorrências aeronáuticas com um dashboard interativo para explorar os dados por conta própria.</p>
+    <div class="tags"><span class="tag">Streamlit</span><span class="tag">Visualização</span><span class="tag">Análise exploratória</span></div>
+    <div class="links">
+      <a href="https://bit.ly/3sitOd0">Análise →</a>
+      <a href="https://bit.ly/3d06V82">Dashboard →</a>
+    </div>
+  </div>
+
+  <div class="project">
+    <h3>Reconhecimento facial com PCA</h3>
+    <p>Redução de dimensionalidade com Análise de Componentes Principais combinada a classificadores de aprendizado de máquina para reconhecer rostos.</p>
+    <div class="tags"><span class="tag">PCA</span><span class="tag">Visão computacional</span><span class="tag">scikit-learn</span></div>
+    <div class="links"><a href="https://bit.ly/3Bj0NSX">Projeto →</a></div>
+  </div>
+
+  <div class="project">
+    <h3>Detecção de fraude em cartão</h3>
+    <p>Classificador binário para transações fraudulentas, um problema clássico de classes desbalanceadas, em que acertar a minoria importa mais que a acurácia geral.</p>
+    <div class="tags"><span class="tag">Classificação</span><span class="tag">Classes desbalanceadas</span><span class="tag">Finanças</span></div>
+    <div class="links"><a href="https://bit.ly/3f84qBZ">Projeto →</a></div>
+  </div>
+
+  <div class="project">
+    <h3>Portfólio AEDI (PPCA/UnB)</h3>
+    <p>Trabalhos de análise estatística de dados desenvolvidos no mestrado, publicados como site.</p>
+    <div class="tags"><span class="tag">Estatística</span><span class="tag">Mestrado</span></div>
+    <div class="links"><a href="https://angelobuso.github.io/ppca-aedi/">Acessar →</a></div>
+  </div>
+
+  <div class="project">
+    <h3>ML em problemas do cotidiano</h3>
+    <p>Coleção de algoritmos de aprendizado de máquina aplicados a problemas práticos, com a matemática de cada um.</p>
+    <div class="tags"><span class="tag">Regressão</span><span class="tag">Classificação</span><span class="tag">Clustering</span></div>
+    <div class="links"><a href="https://bit.ly/ml_buso">Projeto →</a></div>
+  </div>
+
+</div>
+```
+
+## Arquivo
+
+::: {.archive}
+- [Análise de dados do Airbnb no Rio de Janeiro](http://bit.ly/385sRNi)
+- [E o Rio de Janeiro continua lindo? Análise da violência no estado](https://bit.ly/3cDL6w2)
+- [Panorama da Covid-19 no Brasil e no mundo](https://bit.ly/3gdPNi2)
+- [Classificador de churn](https://bit.ly/3vMkEu0)
+- [Nuvem de palavras com técnicas de PLN](https://bit.ly/3ADZ89K)
+- [Aplicativo que gera nuvens de palavras](https://bit.ly/buso-gera-nuvem)
+- [Manipulação de imagens com Python](https://bit.ly/3drcqN6)
+- [Raspagem de perfis profissionais](https://bit.ly/3uePuHX)
+:::

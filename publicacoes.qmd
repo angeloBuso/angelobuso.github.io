@@ -1,0 +1,30 @@
+---
+title: "Publicações"
+---
+
+## Artigos
+
+::: {.pub}
+[Em preparação]{.status}
+
+**Artigo derivado da dissertação de mestrado**, sobre aprendizado de máquina causal para estimar a resposta do aceite à taxa de juros em crédito. Mais detalhes em [Pesquisa](pesquisa.qmd).
+:::
+
+<!--
+Modelo para quando houver publicação:
+
+::: {.pub}
+[Conferência · 2027]{.status}
+
+**Título do artigo.** Buso, A.; Rodrigues, G. S. *Nome do evento ou periódico*, 2027.
+[PDF](files/artigo.pdf) · [Código](https://github.com/angeloBuso/...) · [DOI](https://doi.org/...)
+:::
+-->
+
+## Trabalhos acadêmicos
+
+- **Portfólio de trabalhos da disciplina AEDI (PPCA/UnB).** Análises estatísticas desenvolvidas no mestrado. [Acessar](https://angelobuso.github.io/ppca-aedi/)
+
+## Divulgação
+
+- **Textos no Medium.** Artigos sobre ciência de dados e aprendizado de máquina. [angelobuso-jr.medium.com](https://angelobuso-jr.medium.com/)
