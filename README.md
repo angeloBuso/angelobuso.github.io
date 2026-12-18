@@ -36,5 +36,6 @@ quarto preview --profile preview  # idem, mostrando os rascunhos (draft: true)
 - [ ] Links do Lattes e do ORCID em `index.qmd` e `cv.qmd`. Estão comentados.
 - [ ] CV em PDF em `files/cv.pdf`. A linha está comentada em `cv.qmd`.
 - [ ] Instituições da graduação e do MBA em Gestão Bancária, em `cv.qmd`.
-- [ ] Trocar os links bit.ly dos projetos pelos endereços diretos do GitHub, porque links encurtados podem quebrar.
+- [x] Trocar os links bit.ly dos projetos pelos endereços diretos do GitHub, porque links encurtados podem quebrar.
+- [ ] Republicar os apps que estavam no Heroku (dashboard do "É seguro voar?", nuvem de palavras, manipulação de imagens) e recolocar os links em `projetos.qmd`.
 - [ ] Revisar a nota-rascunho em `notas/2026-12-um-repositorio-dois-agentes/`.

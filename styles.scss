@@ -63,13 +63,16 @@ a { text-underline-offset: 3px; }
 .highlight {
   border: 1px solid $line; border-radius: 10px; padding: 1.1rem 1.2rem;
   background: #fbfcfc; transition: border-color .15s, transform .15s;
-  h3 { font-size: 1.05rem; margin: .1rem 0 .4rem; }
+  .card-title {
+    font-family: $headings-font-family; font-weight: 600; font-size: 1.05rem;
+    line-height: 1.3; letter-spacing: -0.01em; margin: .1rem 0 .4rem;
+  }
   p { font-size: .92rem; color: $muted; margin: 0; }
   height: 100%;
   &:hover { border-color: $primary; transform: translateY(-2px); }
 }
 .highlights a.stretched, .highlights a.stretched * { text-decoration: none !important; color: inherit; }
-.highlights a.stretched h3 { color: $primary; }
+.highlights a.stretched .card-title { color: $primary; }
 
 /* ---------- Cartões de projeto ---------- */
 .project-grid {
